@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git --skip-git)",
+      "Bash(npx create-next-app@latest itteknikk --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git)",
+      "Bash(npm init:*)",
+      "Bash(mkdir -p \"/Users/philipljung/Documents/Programmering/Itteknikk.no/src/app/kunder/[id]\")",
+      "Bash(mkdir -p \"/Users/philipljung/Documents/Programmering/Itteknikk.no/src/app/kunder/[id]/rediger\")",
+      "Bash(mkdir -p \"/Users/philipljung/Documents/Programmering/Itteknikk.no/src/app/kunder/[id]/objekt/ny\")",
+      "Bash(npx next:*)",
+      "mcp__claude_ai_Supabase__list_organizations"
+    ],
+    "additionalDirectories": [
+      "/Users/philipljung/Documents/Programmering/Itteknikk.no/src/app/kunder/[id]",
+      "/Users/philipljung/Documents/Programmering/Itteknikk.no/src/app/kunder/[id]/objekt/[objektId]"
+    ]
+  }
+}
